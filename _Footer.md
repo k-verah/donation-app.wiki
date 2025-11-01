@@ -6,3 +6,13 @@ Sin conexión al abrir la app | El usuario abre la app en una zona sin cobertura
 Conexión intermitente | La red fluctúa mientras se cargan imágenes o se envían datos. | La app evita errores bloqueantes y sincroniza en background.
 
 </div></div>
+
+
+
+<head></head>
+Escenario | Descripción | Ejemplo en la app
+-- | -- | --
+Sin conexión al donar | El usuario completa un formulario de donación sin conexión. | La app guarda temporalmente los datos en local y los envía al reconectarse.
+Sin conexión al abrir la app | El usuario abre la app en una zona sin cobertura. | Se muestran los datos cacheados del último uso.
+Conexión intermitente | La red fluctúa mientras se cargan imágenes o se envían datos. | La app evita errores bloqueantes y sincroniza en background.
+
